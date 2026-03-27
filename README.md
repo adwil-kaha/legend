@@ -1,0 +1,2 @@
+# legend
+SELAMAT DATANG DI KAFE SAYA
